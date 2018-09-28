@@ -1,0 +1,1 @@
+The following guide is aimed at Educators who wish to use Susereum in Software Engineering courses.
