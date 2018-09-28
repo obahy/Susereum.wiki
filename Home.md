@@ -2,5 +2,5 @@ Welcome to the Susereum wiki! Please visit Susereum [Susereum](Susereum.com) and
 
 Susereum is a Blockchain Based Platform that rewards developers for their sustainable code contributions. It creates a permanent immutable credit (called Suse) when a contributor improves the codebase sustainability. Susereum empowers project stakeholders to dynamically redefine sustainability metrics that best characterize their project priorities, technologies, and context.
 
-This Wiki provides guides for Susereum users and for Susereum Developers.
+This Wiki provides guides for [Susereum Users](https://github.com/obahy/Susereum/wiki/Susereum-User-Guide) and for Susereum Developers.
 
