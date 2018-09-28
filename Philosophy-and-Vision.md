@@ -1,0 +1,1 @@
+Susereum's Philosophy and Vision!
