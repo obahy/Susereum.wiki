@@ -1,5 +1,3 @@
-# Susereum's protocol
-
 Susereum's protocol is the only mechanism to modify sustainability metrics.
 
 The Image below describes the necessary steps to modify sustainability metrics. Users can propose new metrics at any moment, the only condition to propose a new metric is that only one proposal can be active at the same time.

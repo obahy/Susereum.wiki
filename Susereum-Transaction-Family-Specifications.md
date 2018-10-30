@@ -24,7 +24,7 @@ The above table represents an example of a code smell transaciton. Each column i
 4. __**state**__: represent the state of a transaction on ay given moment, a transaction could have different state througout its cycle.
 5. __**time**__: represent the moment that a transaction was created, the time attribute is only use on transactions of type proposal.
 
-![alt text](https://github.com/obahy/Susereum/wiki/images/family_encoding.png "Family Encoding")
+![alt text](https://github.com/obahy/Susereum/wiki/images/family_encoding.PNG "Family Encoding")
 
 ## Family functions
 code-smell family has several functions that can be use to send transactions and review those transactions within the chain.
