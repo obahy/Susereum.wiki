@@ -1,4 +1,4 @@
-Welcome to the Susereum wiki! Please visit [Susereum Homepage](Susereum.com) and read the [Vision Paper](https://www.dropbox.com/s/kli28l31zpympmo/Sustainable%20Software%20Systems%20with%20Blockchain.pdf?dl=0).
+Welcome to the Susereum wiki! Please read the [Vision Paper](https://www.dropbox.com/s/kli28l31zpympmo/Sustainable%20Software%20Systems%20with%20Blockchain.pdf?dl=0).
 
 Susereum is a Blockchain Based Platform that rewards developers for their sustainable code contributions. It creates a permanent immutable credit (called Suse) when a contributor improves the codebase sustainability. Susereum empowers project stakeholders to dynamically redefine sustainability metrics that best characterize their project priorities, technologies, and context. Susereum's vision is to establish novel incentive structures to systematically prioritize sustainability. Read more about Susereum's [Philosophy and Vision](https://github.com/obahy/Susereum/wiki/Philosophy-and-Vision).
 
