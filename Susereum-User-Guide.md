@@ -27,7 +27,7 @@ The following guide provides the requirements and steps for users who are intere
 
 Since Susereum is still currently under development, the Github app is not currently available in your repo. For the time being, you can install Susereum using the following steps:
 
-* Use the Command Prompt/Terminal/your favorite python editor to clone or download the Susereum Repository by using the following link: 
+* Use the Command Prompt/Terminal/your favorite Python Editor to clone or download the Susereum Repository by using the following link: 
 
 ```
 https://github.com/obahy/Susereum.git
