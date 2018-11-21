@@ -99,7 +99,7 @@ Developer settings / GitHub Apps and click Edit beside the Susereum app.
 In the Susereum GitHub app, you can specify what permissions, and events you want GitHub to notify you in your application. Below is a screenshot of some permissions that be activated.
 
 
-[![Settings](https://github.com/obahy/Susereum/wiki/images/img-1.png)](https://drive.google.com/open?id=1dmaLx64cP8I0sGDr8wK5R0QONiv4ESKx)
+![SSH](https://github.com/obahy/Susereum/wiki/images/ssh.png)
 
 [![Permissions](https://github.com/obahy/Susereum/wiki/images/img-2.png)](https://drive.google.com/open?id=1t8rFMLFtXlsF0azZU4vN99iIKhaFeERz)
 
@@ -277,4 +277,3 @@ Link to clone Susereum project for developers who wish to modify and
 view the code base:
 
 <git\@github.com:obahy/Susereum.git>
-
