@@ -158,7 +158,7 @@ do this once on your computer.
 You should get the following output:
 
 
-[![Output](https://github.com/obahy/Susereum/wiki/images/img-3.png)](![Output](https://github.com/obahy/Susereum/wiki/images/img-3.png))
+(![Output](https://github.com/obahy/Susereum/wiki/images/img-3.png))
 
 ### **Run the Smee Proxy**
 
