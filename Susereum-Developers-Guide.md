@@ -227,8 +227,8 @@ Note: *the ID can be found in the About section of the GitHub App
 general settings page*
 
 ```
-  export GITHUB\_WEBHOOK\_SECRET**=**”"practicum2018"\"
-  export GITHUB\_PRIVATE\_KEY**=**\`awk \'{printf \"%s\\\\n\", \$0}\' private-key.pem\`
+  export GITHUB\_WEBHOOK\_SECRET="practicum2018"
+  export GITHUB\_PRIVATE\_KEY=`awk '{printf \"%s\\\\n\", \$0}\' private-key.pem\`
 ```
 
 
