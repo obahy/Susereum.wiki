@@ -267,11 +267,14 @@ Here are some helpful links that will help you navigate through the
 Susereum product:
 
 
+
 How to edit Suseruem scripts on your local machine/device:
+
 <https://drive.google.com/open?id=1SA41HhLmiXrnO5CyacVwMkrxVZkzMJvx>
 
 
 Link to clone Susereum project for developers who wish to modify and 
 view the code base:
- <git\@github.com:obahy/Susereum.git>
+
+<git\@github.com:obahy/Susereum.git>
 
