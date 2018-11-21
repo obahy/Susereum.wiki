@@ -80,9 +80,8 @@ account was created specifically for Susereum. The credentials to access
 this account are the following:
 
 
-Email: <susereum@gmail.com>
-
-Password: rFmqNBlr8Gw6
+>Email: <susereum@gmail.com>
+>Password: rFmqNBlr8Gw6
 
 
 ### **GitHub App Settings**
@@ -99,7 +98,7 @@ Developer settings / GitHub Apps and click Edit beside the Susereum app.
 In the Susereum GitHub app, you can specify what permissions, and events you want GitHub to notify you in your application. Below is a screenshot of some permissions that be activated.
 
 
-![SSH](https://github.com/obahy/Susereum/wiki/images/ssh.png)
+![Permissions](https://github.com/obahy/Susereum/wiki/images/permissions.png
 
 [![Permissions](https://github.com/obahy/Susereum/wiki/images/img-2.png)](https://drive.google.com/open?id=1t8rFMLFtXlsF0azZU4vN99iIKhaFeERz)
 
