@@ -47,6 +47,7 @@ https://pygobject.readthedocs.io/en/latest/getting_started.html
 Congratulations! You can now start your journey on developing more sustainable code!
 
 
+## How to use Susereum!
 
 **1) Request Project Listing**
 The first step is to request your project codebase to be enlisted in Susereum. Enlisting your codebase allows Susereum to monitor your codebase sustainability, measure sustainability changes over time, and issue credit (Suse) for contributors.
