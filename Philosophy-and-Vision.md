@@ -12,10 +12,9 @@ project's priorities, technologies, and context. Susereum\'s vision is
 to establish novel incentive structures to systematically prioritize
 sustainability.
 
-This Wiki provides guides for [[Susereum
-Users]{.underline}](https://github.com/obahy/Susereum/wiki/Susereum-User-Guide) and
-for [[Susereum
-Developers]{.underline}](https://github.com/obahy/Susereum/wiki/Susereum-Developers).
+This Wiki provides guides for [Susereum
+Users](https://github.com/obahy/Susereum/wiki/Susereum-User-Guide) and
+for [Susereum Developers](https://github.com/obahy/Susereum/wiki/Susereum-Developers).
 Additional information is available
 for [[Educators]{.underline}](https://github.com/obahy/Susereum/wiki/Susereum-for-Education) who
 wish to use Susereum in Software Engineering courses, and
