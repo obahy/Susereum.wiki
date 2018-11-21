@@ -5,7 +5,7 @@ This module analyzes a project's source code and generates a results.csv file th
 smells that include Large Class, Small Class, Large Method, Small Method, Large Parameter List, God Class,
 Inappropriate Intimacy, Comment-to-code ratio (upper and lower bounds).
 
-This module uses a 3rd party tool to perform analysis on the code. The wrapper is basically an interface to filter
+This module uses a third party tool to perform analysis on the code. The wrapper is basically an interface to filter
 out the results generated from SourceMeter 8.2.0. SourceMeter performs many different types of analysis on the supplied
 code base project directory.
 
