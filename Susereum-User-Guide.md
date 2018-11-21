@@ -3,6 +3,7 @@
 
 
 ## Background
+
 Susereum is a software system that aids software projects towards more
 sustainable code. This is accomplished by enforcing a set of code standards that are 
 designed to prevent or mitigate the implementation future code smells.
@@ -10,6 +11,18 @@ designed to prevent or mitigate the implementation future code smells.
 
 Following this further, Susereum keeps track of all agreements and records throughout the 
 project’s lifecycle using blockchain. Susereum also evaluates that a project’s metadata is meeting these set standards.
+
+The following guide provides the requirements and steps for users who are interested in incorporating Susereum to their GitHub project.
+
+
+## Requirements
+
+* Windows 10
+* Ubuntu 16.04
+* Python 3 or higher
+  - If you do not have Python installed, you can download it [here](https://www.python.org/downloads/)
+* Github account
+
 
 
 **1) Request Project Listing**
