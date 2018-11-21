@@ -23,6 +23,24 @@ The following guide provides the requirements and steps for users who are intere
   - If you do not have Python installed, you can download it [here](https://www.python.org/downloads/)
 * Github account
 
+## Installation
+
+Since Susereum is still currently under development, the Github app is not currently available in your repo. For the time being, you can install Susereum using the following steps:
+
+* Use the Command Prompt/Terminal/your favorite python editor to clone or download the Susereum Repository by using the following link: 
+
+```
+https://github.com/obahy/Susereum.git.
+```
+* Once you clone the repository, you now have access to all Susereum’s project files. These include
+GTK+, GUI application using the PyGObject:
+
+``` 
+https://pygobject.readthedocs.io/en/latest/getting_started.html
+```
+
+Congratulations! You can now start your journey on developing more sustainable code!
+
 
 
 **1) Request Project Listing**
