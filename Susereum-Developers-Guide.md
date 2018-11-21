@@ -51,8 +51,8 @@ evaluation reports, proposal history, and project contributors.
 
 
     -   For more details regarding the internal functions of the blockchain,
-        you can consult the official documentation of [Hyperledger Sawtooth]
-        (https://sawtooth.hyperledger.org/docs/core/releases/latest/contents.html)
+        you can consult the official documentation of 
+        [Hyperledger Sawtooth](https://sawtooth.hyperledger.org/docs/core/releases/latest/contents.html)
 
 |  **Python Module** |  **Required Libraries**|
 |-------------------| -----------------------------------------|
