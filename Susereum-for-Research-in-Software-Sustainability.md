@@ -1,1 +1,1 @@
-For more information on Susereum for Research in Software Sustainability, please refer to the [Research on Susereum]() page.
+For more information on Susereum for Research in Software Sustainability, please refer to the [Related Academic Papers](https://github.com/obahy/Susereum/wiki/Related-Academic-Papers) page.
