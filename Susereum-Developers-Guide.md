@@ -63,8 +63,7 @@ evaluation reports, proposal history, and project contributors.
 
 
 *Note: script "\"**install.sh**\" under ServerSideScripts can run on 
-Ubuntu to install
- the required libraries*
+Ubuntu to install the required libraries*
 
 ### Family Transaction
 The data model and transaction language are implemented in a transaction family. The Family transaction processes all transactions, and it is responsible for validating the data its format.
@@ -274,7 +273,7 @@ Type the following:
   python scriptname.py 3000
 ```
 
-Note*: We write 3000 since our proxy is on port 3000*
+*Note: We write 3000 since our proxy is on port 3000*
 
 
 **Helpful links**
@@ -294,4 +293,4 @@ How to edit Suseruem scripts on your local machine/device:
 Link to clone Susereum project for developers who wish to modify and 
 view the code base:
 
-> <git\@github.com:obahy/Susereum.git>
+> git\@github.com:obahy/Susereum.git
