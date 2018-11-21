@@ -81,6 +81,7 @@ this account are the following:
 
 
 >Email: <susereum@gmail.com>
+
 >Password: rFmqNBlr8Gw6
 
 
@@ -100,7 +101,7 @@ In the Susereum GitHub app, you can specify what permissions, and events you wan
 
 ![Permissions](https://github.com/obahy/Susereum/wiki/images/permissions.png)
 
-[![Permissions](https://github.com/obahy/Susereum/wiki/images/img-2.png)](https://drive.google.com/open?id=1t8rFMLFtXlsF0azZU4vN99iIKhaFeERz)
+![Event Subscribing](https://github.com/obahy/Susereum/wiki/images/subscribing.PNG)
 
 
 Below is a list of Susereum’'s current permissions and events:
