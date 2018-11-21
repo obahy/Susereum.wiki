@@ -1,4 +1,18 @@
-# How to use Susereum!
+**Susereum User’s Guide**
+==============================
+
+
+### **What is Susereum?**
+
+
+Susereum is a software system that aids software projects towards more
+sustainable code. This is accomplished by enforcing a set of code standards that are 
+designed to prevent or mitigate the implementation future code smells.
+
+
+Following this further, Susereum keeps track of all agreements and records throughout the 
+project’s lifecycle using blockchain. Susereum also evaluates that a project’s metadata is meeting these set standards.
+
 
 **1) Request Project Listing**
 The first step is to request your project codebase to be enlisted in Susereum. Enlisting your codebase allows Susereum to monitor your codebase sustainability, measure sustainability changes over time, and issue credit (Suse) for contributors.
