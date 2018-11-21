@@ -15,9 +15,6 @@ sustainability.
 This Wiki provides guides for [Susereum
 Users](https://github.com/obahy/Susereum/wiki/Susereum-User-Guide) and
 for [Susereum Developers](https://github.com/obahy/Susereum/wiki/Susereum-Developers).
-Additional information is available
-for [[Educators]{.underline}](https://github.com/obahy/Susereum/wiki/Susereum-for-Education) who
-wish to use Susereum in Software Engineering courses, and
-for [[Researchers]{.underline}](https://github.com/obahy/Susereum/wiki/Susereum-for-Research-in-Software-Sustainability) with
-interest in research in Software Sustainability. See [[List of Related
+Additional information is available for [Educators](https://github.com/obahy/Susereum/wiki/Susereum-for-Education) who wish to use Susereum in Software Engineering courses, and
+for [Researchers](https://github.com/obahy/Susereum/wiki/Susereum-for-Research-in-Software-Sustainability) with interest in research in Software Sustainability. See [[List of Related
 Papers]](https://github.com/obahy/Susereum/wiki/Related-Academic-Papers).
