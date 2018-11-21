@@ -153,7 +153,7 @@ In the Susereum’'s Github App Settings, you will notice the Homepage URL and W
 On your terminal/command prompt SSH command into the server by entering:
 
 ```
-    ssh [practicum2018\@129.108.7.2](about:blank)
+    ssh practicum2018\@129.108.7.2
     password:practicum2018
 ```
 
