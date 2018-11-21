@@ -59,3 +59,9 @@ Your project dashboard provides two functionalities to all your project team mem
 
 **3) Redefine Sustainability Metrics**
 Any stakeholder in your team can propose new or edit existing metrics by following [Susereum Protocol](https://github.com/obahy/Susereum/wiki/Susereum's-Protocol).
+
+## Add Features
+
+Currently Susereum offers the discovery of nine code smells. If you wish to see another code smell in future iterations, you can send your request to:
+
+> <Susereum@gmail.com> 
