@@ -62,7 +62,7 @@ evaluation reports, proposal history, and project contributors.
 | GUI               |  Gtk 3.0, PyGObject, requests, matplotlib|
 
 
-*Note: script "\"**install.sh**\" under ServerSideScripts can run on 
+*Note: script "**install.sh**" under ServerSideScripts can run on 
 Ubuntu to install the required libraries*
 
 ### Family Transaction
