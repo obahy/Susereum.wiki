@@ -30,7 +30,7 @@ Since Susereum is still currently under development, the Github app is not curre
 * Use the Command Prompt/Terminal/your favorite python editor to clone or download the Susereum Repository by using the following link: 
 
 ```
-https://github.com/obahy/Susereum.git.
+https://github.com/obahy/Susereum.git
 ```
 * Once you clone the repository, you now have access to all Susereum’s project files. These include
 GTK+, GUI application using the PyGObject:
@@ -38,6 +38,11 @@ GTK+, GUI application using the PyGObject:
 ``` 
 https://pygobject.readthedocs.io/en/latest/getting_started.html
 ```
+
+* Locate the login script which can be found under, “Susereum-master/GUI/login_screen.py”. Run the script and enter your GitHub credentials. 
+
+* In future iterations, we will make this process a downloadable file 
+
 
 Congratulations! You can now start your journey on developing more sustainable code!
 
