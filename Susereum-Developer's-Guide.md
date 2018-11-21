@@ -61,7 +61,7 @@ evaluation reports, proposal history, and project contributors.
 *Note: script "**install.sh**" under ServerSideScripts can run on 
 Ubuntu to install the required libraries*
 
-### Family Transaction
+### Family Transactions
 The data model and transaction language are implemented in a transaction family. The Family transaction processes all transactions, and it is responsible for validating the data its format.
 
 The Family Transaction Module consists of three core families each family handles different business logic:
