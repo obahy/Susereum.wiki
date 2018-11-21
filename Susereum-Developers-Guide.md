@@ -88,9 +88,9 @@ account was created specifically for Susereum. The credentials to access
 this account are the following:
 
 
->Email: <susereum@gmail.com>
->Password: rFmqNBlr8Gw6
-
+'''Email: <susereum@gmail.com>
+Password: rFmqNBlr8Gw6
+'''
 
 ### **GitHub App Settings**
 
