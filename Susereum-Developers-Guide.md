@@ -219,7 +219,7 @@ Now you need to enter some environment variables. You may want to save these in 
 Enter the following commands:
 
 ```
-  export GITHUB\_APP\_IDENTIFIER**=**18490
+  export GITHUB\_APP\_IDENTIFIER=18490
 ```
 
 
@@ -228,7 +228,7 @@ general settings page*
 
 ```
   export GITHUB\_WEBHOOK\_SECRET="practicum2018"
-  export GITHUB\_PRIVATE\_KEY=`awk '{printf \"%s\\\\n\", \$0}\' private-key.pem\`
+  export GITHUB\_PRIVATE\_KEY=`awk '{printf "%s\\n", $0}' private-key.pem`
 ```
 
 
