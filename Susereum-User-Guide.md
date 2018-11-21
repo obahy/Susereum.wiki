@@ -2,7 +2,7 @@
 ==============================
 
 
-### **What is Susereum?**
+## **Background**
 
 
 Susereum is a software system that aids software projects towards more
