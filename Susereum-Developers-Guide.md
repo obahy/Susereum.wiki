@@ -70,9 +70,9 @@ Ubuntu to install
 The data model and transaction language are implemented in a transaction family. The Family transaction processes all transactions, and it is responsible for validating the data its format.
 
 The Family Transaction Module consists of three core families each family handles different business logic:
-1. [code-smell](https://github.com/obahy/Susereum/wiki/Susereum-Transaction-Family-Specification)
-2. [health-measure](https://github.com/obahy/Susereum/wiki/Susereum-Transaction-Family-Specification)
-3. [suse](https://github.com/obahy/Susereum/wiki/Susereum-Transaction-Family-Specification)
+1. [Code Smells](https://github.com/obahy/Susereum/wiki/Susereum-Transaction-Family-Specification)
+2. [Health Measures](https://github.com/obahy/Susereum/wiki/Susereum-Transaction-Family-Specification)
+3. [Suse](https://github.com/obahy/Susereum/wiki/Susereum-Transaction-Family-Specification)
 
 
 **Accessing Susereum’'s Application Settings**
@@ -153,10 +153,10 @@ In the Susereum’'s Github App Settings, you will notice the Homepage URL and W
 
 On your terminal/command prompt SSH command into the server by entering:
 
-
->   ssh [practicum2018\@129.108.7.2](about:blank)
->   password:practicum2018
-
+```
+    ssh [practicum2018\@129.108.7.2](about:blank)
+    password:practicum2018
+```
 
 If it is your first-time logging into the server, you will be asked if 
 you want to accept the connection please type Yes. You will only have to 
