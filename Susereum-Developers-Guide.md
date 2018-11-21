@@ -158,7 +158,7 @@ do this once on your computer.
 You should get the following output:
 
 
-(![Output](https://github.com/obahy/Susereum/wiki/images/img-3.png))
+![SSH](https://github.com/obahy/Susereum/wiki/images/ssh.png)
 
 ### **Run the Smee Proxy**
 
