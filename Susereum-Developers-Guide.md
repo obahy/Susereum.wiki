@@ -50,9 +50,9 @@ evaluation reports, proposal history, and project contributors.
         <https://sawtooth.hyperledger.org/docs/core/releases/latest/app_developers_guide/ubuntu.html>
 
 
-    -   For more information on sawtooth, please view the following
-        link:
-        <https://sawtooth.hyperledger.org/docs/core/releases/latest/introduction.html>
+    -   For more details regarding the internal functions of the blockchain,
+        you can consult the official documentation of [Hyperledger Sawtooth
+        (https://sawtooth.hyperledger.org/docs/core/releases/latest/contents.html)
 
 |  **Python Module** |  **Required Libraries**|
 |-------------------| -----------------------------------------|
@@ -65,6 +65,14 @@ evaluation reports, proposal history, and project contributors.
 *Note: script "\"**install.sh**\" under ServerSideScripts can run on 
 Ubuntu to install
  the required libraries*
+
+### Family Transaction
+The data model and transaction language are implemented in a transaction family. The Family transaction processes all transactions, and it is responsible for validating the data its format.
+
+The Family Transaction Module consists of three core families each family handles different business logic:
+1. [code-smell](https://github.com/obahy/Susereum/wiki/Susereum-Transaction-Family-Specification)
+2. [health-measure](https://github.com/obahy/Susereum/wiki/Susereum-Transaction-Family-Specification)
+3. [suse](https://github.com/obahy/Susereum/wiki/Susereum-Transaction-Family-Specification)
 
 
 **Accessing Susereum’'s Application Settings**
@@ -81,7 +89,6 @@ this account are the following:
 
 
 >Email: <susereum@gmail.com>
-
 >Password: rFmqNBlr8Gw6
 
 
