@@ -1,1 +1,3 @@
-The following guide is aimed at Educators who wish to use Susereum in Software Engineering courses.
+The following guide is aimed at Educators who wish to use Susereum in Software Engineering courses:
+
+For more information on Susereum for Education, please refer to the [Sesereum Developer's Guide]() page.
