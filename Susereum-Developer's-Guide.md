@@ -47,7 +47,8 @@ evaluation reports, proposal history, and project contributors.
 
     -   Use the following link for the steps to install Sawtooth on
         Ubuntu 16:
-        <https://sawtooth.hyperledger.org/docs/core/releases/latest/app_developers_guide/ubuntu.html>
+        [How to install Sawtooth]
+        (https://sawtooth.hyperledger.org/docs/core/releases/latest/app_developers_guide/ubuntu.html)
 
 
     -   For more details regarding the internal functions of the blockchain,
