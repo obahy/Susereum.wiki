@@ -21,4 +21,4 @@ for [[Educators]{.underline}](https://github.com/obahy/Susereum/wiki/Susereum-f
 wish to use Susereum in Software Engineering courses, and
 for [[Researchers]{.underline}](https://github.com/obahy/Susereum/wiki/Susereum-for-Research-in-Software-Sustainability) with
 interest in research in Software Sustainability. See [[List of Related
-Papers]{.underline}](https://github.com/obahy/Susereum/wiki/Related-Academic-Papers).
+Papers]](https://github.com/obahy/Susereum/wiki/Related-Academic-Papers).
