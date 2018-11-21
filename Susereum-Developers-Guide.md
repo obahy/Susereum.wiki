@@ -51,7 +51,7 @@ evaluation reports, proposal history, and project contributors.
 
 
     -   For more details regarding the internal functions of the blockchain,
-        you can consult the official documentation of [Hyperledger Sawtooth
+        you can consult the official documentation of [Hyperledger Sawtooth]
         (https://sawtooth.hyperledger.org/docs/core/releases/latest/contents.html)
 
 |  **Python Module** |  **Required Libraries**|
@@ -89,7 +89,7 @@ this account are the following:
 
 
 ```
-Email: <susereum@gmail.com>
+Email: susereum@gmail.com
 Password: rFmqNBlr8Gw6
 ```
 
@@ -180,23 +180,24 @@ First, navigate your current path to Desktop/Github.
 
 Install:
 
-
->   npm install \--global smee-client
+```
+  npm install \--global smee-client
+```
 
 
 Run the client:
 
-> smee -u https://smee.io/XviEAcJZCaJ9jnW
+```
+  smee -u https://smee.io/XviEAcJZCaJ9jnW
+```
 
 
 You should get the following output:
 
-
+```
 Forwarding https://smee.io/XviEAcJZCaJ9jnW to http://127.0.0.1:3000/
-
-
 Connected https://smee.io/XviEAcJZCaJ9jnW
-
+```
 
 The proxy is now running, leave this in the background.
 
@@ -218,14 +219,18 @@ Now you need to enter some environment variables. You may want to save these in 
 
 Enter the following commands:
 
-> export GITHUB\_APP\_IDENTIFIER**=**18490
+```
+  export GITHUB\_APP\_IDENTIFIER**=**18490
+```
 
 
 Note: *the ID can be found in the About section of the GitHub App 
 general settings page*
 
-> export GITHUB\_WEBHOOK\_SECRET**=**”"practicum2018"\"
-> export GITHUB\_PRIVATE\_KEY**=**\`awk \'{printf \"%s\\\\n\", \$0}\' private-key.pem\`
+```
+  export GITHUB\_WEBHOOK\_SECRET**=**”"practicum2018"\"
+  export GITHUB\_PRIVATE\_KEY**=**\`awk \'{printf \"%s\\\\n\", \$0}\' private-key.pem\`
+```
 
 
 *Note: Don’'t forget that backtick at the end of  .pem\` and that you are 
@@ -236,10 +241,11 @@ at the path of where your private path key file is stored.*
 
 
 To make sure your environment variables are set up correctly you can 
-enter the following command
+enter the following command:
 
-> env
-
+```
+  env
+```
 
 A list of your local environment variables will be displayed.
 
@@ -248,10 +254,12 @@ If your key was stored correctly you should have something similar to
 this:
 
 
->   GITHUB\_PRIVATE\_KEY=---\-\-\-\--BEGIN RSA PRIVATE KEY-----
->  \-\-\-\--
->   Blah blah blah key stuff
->   \---\-\-\-\--END RSA PRIVATE KEY-----\-\-\-\--
+```
+    GITHUB\_PRIVATE\_KEY=---\-\-\-\--BEGIN RSA PRIVATE KEY-----
+   \-\-\-\--
+    Blah blah blah key stuff
+    \---\-\-\-\--END RSA PRIVATE KEY-----\-\-\-\--
+```
 
 **Running scripts**
 -------------------
@@ -262,7 +270,9 @@ Now anytime somebody pushes to the SampleProject1 and SampleProject2 repositorie
 
 Type the following:
 
-> python scriptname.py 3000
+```
+  python scriptname.py 3000
+```
 
 Note*: We write 3000 since our proxy is on port 3000*
 
