@@ -81,6 +81,7 @@ this account are the following:
 
 
 Email: <susereum@gmail.com>
+
 Password: rFmqNBlr8Gw6
 
 
@@ -267,13 +268,14 @@ Susereum product:
 
 
 How to edit Suseruem scripts on your local machine/device:
+
+
 <https://drive.google.com/open?id=1SA41HhLmiXrnO5CyacVwMkrxVZkzMJvx>
 
 
 Link to clone Susereum project for developers who wish to modify and 
 view the code base:
+
+
  <git\@github.com:obahy/Susereum.git>
-<!--stackedit_data:
-eyJoaXN0b3J5IjpbNDcyMzE3OTg5LDEyMTAyNDc2MTgsLTUzMT
-AyMTM3MF19
--->
+
