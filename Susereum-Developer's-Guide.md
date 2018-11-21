@@ -1,7 +1,3 @@
-**Susereum Developer’s Guide**
-==============================
-
-
 **Introduction**
 ----------------
 
