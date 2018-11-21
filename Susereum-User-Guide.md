@@ -2,8 +2,7 @@
 ==============================
 
 
-## **Background**
-
+## Background
 
 Susereum is a software system that aids software projects towards more
 sustainable code. This is accomplished by enforcing a set of code standards that are 
