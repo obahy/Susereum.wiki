@@ -111,12 +111,12 @@ In the Susereum GitHub app, you can specify what permissions, and events you wan
 ![Event Subscribing](https://github.com/obahy/Susereum/wiki/images/subscribing.PNG)
 
 
-Below is a list of Susereum’'s current permissions and events:
+Below is a list of Susereum's current permissions and events:
 
 | **Permissions Name** |  **Access Level**|
 |----------------------| ---------------------|
-|Repository contents  |  Read and Write|
-| Repository metadata  |  Read|
+|Repository Contents  |  Read and Write|
+| Repository Metadata  |  Read|
 | Push                  | Subscribed to event |
 
 
