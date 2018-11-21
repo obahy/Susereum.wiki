@@ -176,7 +176,7 @@ First, navigate your current path to Desktop/Github.
 Install:
 
 ```
-  npm install \--global smee-client
+  npm install --global smee-client
 ```
 
 
