@@ -98,11 +98,9 @@ Developer settings / GitHub Apps and click Edit beside the Susereum app.
 In the Susereum GitHub app, you can specify what permissions, and events you want GitHub to notify you in your application. Below is a screenshot of some permissions that be activated.
 
 
-![Settings](https://github.com/obahy/Susereum/wiki/images/img-1.png)
+[![Settings](https://github.com/obahy/Susereum/wiki/images/img-1.png)](https://drive.google.com/open?id=1dmaLx64cP8I0sGDr8wK5R0QONiv4ESKx)
 
-
-![Permissions](https://github.com/obahy/Susereum/wiki/images/img-2.png)
-
+[![Permissions](https://github.com/obahy/Susereum/wiki/images/img-2.png)](https://drive.google.com/open?id=1t8rFMLFtXlsF0azZU4vN99iIKhaFeERz)
 
 
 Below is a list of Susereum’'s current permissions and events:
@@ -159,8 +157,7 @@ do this once on your computer.
 You should get the following output:
 
 
-![Output](https://github.com/obahy/Susereum/wiki/images/img-3.png)
-
+[![Output](https://github.com/obahy/Susereum/wiki/images/img-3.png)](![Output](https://github.com/obahy/Susereum/wiki/images/img-3.png))
 
 ### **Run the Smee Proxy**
 
