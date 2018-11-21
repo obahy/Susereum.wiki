@@ -1,1 +1,1 @@
-Susereum Philosophy and Vision.
+For more information on Susereum for Research in Software Sustainability, please refer to the [Research on Susereum]() page.
