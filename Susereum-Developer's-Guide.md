@@ -70,7 +70,7 @@ The Family Transaction Module consists of three core families each family handle
 3. [Suse](https://github.com/obahy/Susereum/wiki/Susereum-Transaction-Family-Specification)
 
 
-# How Susereum Achieves Sustainable Code
+## How Susereum Achieves Sustainable Code
 
 ## Code Analysis
 
