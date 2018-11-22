@@ -65,9 +65,9 @@ Ubuntu to install the required libraries*
 The data model and transaction language are implemented in a transaction family. The Family transaction processes all transactions, and it is responsible for validating the data its format.
 
 The Family Transaction Module consists of three core families each family handles different business logic:
-1. [Code Smells](https://github.com/obahy/Susereum/wiki/Susereum-Transaction-Family-Specification)
-2. [Health Measures](https://github.com/obahy/Susereum/wiki/Susereum-Transaction-Family-Specification)
-3. [Suse](https://github.com/obahy/Susereum/wiki/Susereum-Transaction-Family-Specification)
+1. [Code Smells](https://github.com/obahy/Susereum/wiki/Susereum-Transaction-Family-Specifications)
+2. [Health Measures](https://github.com/obahy/Susereum/wiki/Susereum-Transaction-Family-Specifications)
+3. [Suse](https://github.com/obahy/Susereum/wiki/Susereum-Transaction-Family-Specifications)
 
 
 ## How Susereum Achieves Sustainable Code
