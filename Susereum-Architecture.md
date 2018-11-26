@@ -1,5 +1,8 @@
 # Overview
 
+Susereum is a Blockchain Based Platform that rewards developers for their sustainable code contributions. It creates a permanent immutable credit when a contributor improves the codebase sustainability. 
+
+
 Susereum's Architecture consists of six submodules:
 
 * GitHub Listener: Responsible for listening for GitHub webhook events where the GitHub API to upholds the notifies Github Listener when a GitHub event occurs that is implemented by the user.
