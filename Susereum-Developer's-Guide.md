@@ -61,13 +61,6 @@ evaluation reports, proposal history, and project contributors.
 *Note: script "**install.sh**" under ServerSideScripts can run on 
 Ubuntu to install the required libraries*
 
-### Family Transactions
-The data model and transaction language are implemented in a transaction family. The Family transaction processes all transactions, and it is responsible for validating the data its format.
-
-The Family Transaction Module consists of three core families each family handles different business logic:
-1. [Code Smells](https://github.com/obahy/Susereum/wiki/Susereum-Transaction-Family-Specifications)
-2. [Health Measures](https://github.com/obahy/Susereum/wiki/Susereum-Transaction-Family-Specifications)
-3. [Suse](https://github.com/obahy/Susereum/wiki/Susereum-Transaction-Family-Specifications)
 
 ### Developing Susereum for Personal Use
 For developers who wish to modify or view the code base for Susereum can do so on their system/machine by cloning the following GitHub link:
@@ -164,12 +157,32 @@ project. This would need to be changed to account for other programming language
     these other languages. 
 - `def consolidate_metrics(project_name, project_type, results_dir):`
     - This function in responsible for consolidating metrics that are generated from Source Meter analysis into a 
-    single CSV file that contains only those metrics that are related to smells that Susereum recognizes. A change to 
-    this function would be needed because depending on what type of project is being analyzed, Source Meter will generate
-    its files in a directory that corresponds to the executable used and the project type. For example, a Java project
-    will require Source Meter's Java executable. When this executable is ran, Source Meter will generate its files in: 
-    `<Path to results directory specified>/<project name>/java/`. Extending the language support for the wrapper would
-    require one to account for this Source Meter behavior. 
+    single CSV file that contains only those metrics that are related to smells that Susereum recognizes. A change to this function would be needed because depending on what type of project is being analyzed, Source Meter will generate its files in a directory that corresponds to the executable used and the project type. For example, a Java project will require Source Meter's Java executable. When this executable is ran, Source Meter will generate its files in: `<Path to results directory specified>/<project name>/java/`. Extending the language support for the wrapper would require one to account for this Source Meter behavior. 
+
+## Sawtooth Blockchain Module
+Sawtooth consist of three sub-modules that handle diverse tasks from validating blocks to processing and verifying the proper format and use of code smell, proposals, and commits.
+
+### REST-API
+Hyperledger Sawtooth provides a pragmatic RESTish API for clients to interact with a validator using common HTTP/JSON standards. It is an entirely separate process, which once running, allows transactions to be submitted and blocks to be read with a common language-neutral interface.
+
+The REST API treats the validator mostly as a black box, submitting transactions and fetching the results.
+
+### Validator
+The Validator module acts ass a middleman between the REST API and the Family Transaction. This Module processes most of the blockchain related operations like consensus protocol, validating and generating blocks. The validator module also interacts as a network layer for Sawtooth. This layer is responsible for peers communication, network, and message delivery.
+
+Sawtooth defines three states related to the connection between any two validator nodes:
+
+* Unconnected
+* Connected - A connection is a required prerequisite for peering.
+* Peered - A bidirectional relationship that forms the base case for application-level message passing.
+
+### Family Transactions
+The data model and transaction language are implemented in a transaction family. The Family transaction processes all transactions, and it is responsible for validating the data its format.
+
+The Family Transaction Module consists of three core families each family handles different business logic:
+1. [Code Smells](https://github.com/obahy/Susereum/wiki/Susereum-Transaction-Family-Specifications)
+2. [Health Measures](https://github.com/obahy/Susereum/wiki/Susereum-Transaction-Family-Specifications)
+3. [Suse](https://github.com/obahy/Susereum/wiki/Susereum-Transaction-Family-Specifications)
 
 
 ## Implementing the GUI
