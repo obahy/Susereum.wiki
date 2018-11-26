@@ -69,6 +69,10 @@ The Family Transaction Module consists of three core families each family handle
 2. [Health Measures](https://github.com/obahy/Susereum/wiki/Susereum-Transaction-Family-Specifications)
 3. [Suse](https://github.com/obahy/Susereum/wiki/Susereum-Transaction-Family-Specifications)
 
+### Developing Susereum for Personal Use
+For developers who wish to modify or view the code base for Susereum can do so on their system/machine by cloning the following GitHub link:
+
+> <https://github.com/git/@github.com:obahy/Susereum.git> 
 
 ## How Susereum Achieves Sustainable Code
 
@@ -166,6 +170,51 @@ project. This would need to be changed to account for other programming language
     will require Source Meter's Java executable. When this executable is ran, Source Meter will generate its files in: 
     `<Path to results directory specified>/<project name>/java/`. Extending the language support for the wrapper would
     require one to account for this Source Meter behavior. 
+
+
+## Implementing the GUI
+
+## Susereum GUI
+Susereum GUI is developed using GIMP Toolkit (a.k.a GTK). GTK is a multi-platform toolkit for creating graphical user interfaces. GTK supports [wide range of languages](https://www.gtk.org/language-bindings.php) including Python and Java. 
+
+For this particular project, we have used GTK 3.0. More information about GTK can be found on [Gtk.org](https://www.gtk.org/)
+
+### GUI Dependencies
+
+Since we have used Ubuntu as the primary OS for Susereum development, the steps to install the GUI dependencies are as follows:
+
+#### Install Python
+
+```bash
+    sudo apt-get -y install python
+```
+
+### #Install pip for Python
+
+``` 
+    bash
+    sudo apt-get -y install python-pip python-dev build-essential 
+    sudo pip install --upgrade pip
+    sudo pip install --upgrade virtualenv
+```
+
+#### Install GTK and related libraries
+
+``` 
+    bash
+    sudo apt-get install libgtk-3-dev 
+    sudo apt install libgirepository1.0-dev
+    sudo pip install toml
+    sudo pip install matplotlib
+    sudo pip install requests
+```
+
+### GUI Screens
+Add the screens and explain a little about them.
+You should get the following output:
+![SSH](https://github.com/obahy/Susereum/wiki/images/ssh.png)
+
+*Note: If you are not on the UTEP campus, please use a UTEP VPN to connect to the server's IP address*
 
 
 **Accessing Susereum's Application Settings**
@@ -377,14 +426,7 @@ Type the following:
 Here are some helpful links that will help you navigate through the 
 Susereum product:
 
-
-
-How to edit Suseruem scripts on your local machine/device:
+Video on how to edit Suseruem scripts on your local machine/device:
 
 > <https://drive.google.com/open?id=1SA41HhLmiXrnO5CyacVwMkrxVZkzMJvx>
 
-
-Link to clone Susereum project for developers who wish to modify and 
-view the code base:
-
-> git\@github.com:obahy/Susereum.git
