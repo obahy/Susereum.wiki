@@ -229,7 +229,7 @@ Add the screens and explain a little about them.
 You should get the following output:
 ![SSH](https://github.com/obahy/Susereum/wiki/images/ssh.png)
 
-*Note: If you are not on the UTEP campus, please use a UTEP VPN to connect to the server's IP address*
+*Note: If you are not on the UTEP campus, please connect using a UTEP's VPN*
 
 
 **Accessing Susereum's Application Settings**
