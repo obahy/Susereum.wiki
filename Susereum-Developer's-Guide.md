@@ -41,8 +41,8 @@ evaluation reports, proposal history, and project contributors.
 -   Sawtooth
 
 
-    -   Use the following link for the steps to install Sawtooth on
-        Ubuntu 16:
+    -   Susereum is required to be run on blockchain. Use the following link on how to install the components of
+        Sawtooth on Ubuntu 16:
         [How to install Sawtooth](https://sawtooth.hyperledger.org/docs/core/releases/latest/app_developers_guide/ubuntu.html)
 
 
