@@ -184,6 +184,8 @@ The Family Transaction Module consists of three core families each family handle
 2. [Health Measures](https://github.com/obahy/Susereum/wiki/Susereum-Transaction-Family-Specifications)
 3. [Suse](https://github.com/obahy/Susereum/wiki/Susereum-Transaction-Family-Specifications)
 
+For more details regarding Sawtooth can be found in the official documentation of [Hyperledger Sawtooth](https://sawtooth.hyperledger.org/docs/core/releases/latest/contents.html)
+
 
 ## Implementing the GUI
 
