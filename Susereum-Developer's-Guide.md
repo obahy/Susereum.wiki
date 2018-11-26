@@ -62,7 +62,7 @@ evaluation reports, proposal history, and project contributors.
 Ubuntu to install the required libraries*
 
 
-### Developing Susereum for Personal Use
+## Developing Susereum for Personal Use
 For developers who wish to modify or view the code base for Susereum can do so on their system/machine by cloning the following GitHub link:
 
 > <https://github.com/obahy/Susereum.git> 
