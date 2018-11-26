@@ -72,7 +72,7 @@ The Family Transaction Module consists of three core families each family handle
 ### Developing Susereum for Personal Use
 For developers who wish to modify or view the code base for Susereum can do so on their system/machine by cloning the following GitHub link:
 
-> <https://github.com/git/@github.com:obahy/Susereum.git> 
+> git@github.com:obahy/Susereum.git 
 
 ## How Susereum Achieves Sustainable Code
 
@@ -429,4 +429,3 @@ Susereum product:
 Video on how to edit Suseruem scripts on your local machine/device:
 
 > <https://drive.google.com/open?id=1SA41HhLmiXrnO5CyacVwMkrxVZkzMJvx>
-
