@@ -280,45 +280,39 @@ Covers all the conditions, validations, and calculations to estimate improvement
 9.  Get average of each calculated health of all *Code Smells* to get
     total *health* which represents the total health measure of the code base. Compare the health measure against the previous health measure of the project to assess health improvement or health declination.
 
-<!-- -->
 
 **Health measure functions**
 
 Use formulas to calculate and validate conditions of the *Code Metric* *(cm)* value, which are, less than the small *Code Smell  Metric (scm)* for penalization*,* greater than the large *Code Smell Metric (lcs)* for penalization*, or* none of them for reward. This is to calculate the *health* *(h)* of each line of evaluated code included by the code analysis.
 
-<!-- -->
 
 1.  The reward constant (*rw*) stores 100. This value is the total of
     units rewarded for complying with the corresponding *Code Smell* parameters. It is also used to calculate the health function.
 
-$$\ \ rw = \ 100$$
+$$\\rw=\100$$
 
 2.  The *health* (*h*) variable is initialized with zero. It stores the
     calculated value of health code once the formula is applied.
 
-$$\ \ h = \ \ 0$$
+$$\\h=\\0$$
 
 3.  Condition for penalization when code metric is under small *Code Smell* (*cm \< scm*)
 
-$$h = \ rw - \ \ \frac{\left( cm - \ scs \right)^{2}}{\text{scs}^{2}}*rw$$
+$$h=\rw-\\\frac{\left(cm-\scs\right)^{2}}{\text{scs}^{2}}*rw$$
 
 4.  Condition for penalization when code metric is over large *Code
     Smell* *(cm \> lcs)*
 
-$$\ \ h = \ \ rw - \ \ \frac{\left( cm - \ lcs \right)^{2}}{\text{lcs}^{2}}*rw$$
+$$\\h=\\rw-\\\frac{\left(cm-\lcs\right)^{2}}{\text{lcs}^{2}}*rw$$
 
-5.  Condition for reward when none of the conditions for penalization are met then
+5.  Condition for reward when none of the conditions for penalization are met then *cm* \>= *scm* and *cm* \<= *lcs*
 
-> *cm* \>= *scm* and *cm* \<= *lcs*
-
-$$h = \ \ rw$$
+$$h=\\rw$$
 
 **Case**
 
-<!-- -->
-
 a)  Code submission with a set of ten classes and *Code Metric* for
-    *Code Smell* line of code (LOC)*. *
+    *Code Smell* line of code (LOC).
 
 b)  small *Code Smell (scs)* is set to 100 and large *Code Smell (lcs)*
     is set to 200.
