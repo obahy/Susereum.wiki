@@ -232,6 +232,115 @@ You should get the following output:
 *Note: If you are not on the UTEP campus, please connect using a UTEP's VPN*
 
 
+## Health Measure Module
+
+**Health Measure Functions to Assess Sustainability of Software**
+
+**Purpose**
+
+ Incentivize and quantify the health and sustainability of code contributions, and ultimately promote sustainable software development practices based on the following requirements:
+
+<!-- -->
+
+1.  Occurrence of a code modification. When the codebase is modified, the network applies health measure functions to estimate the *improvement* or *declination* of the overall health of the codebase because of this modification.
+
+2.  The specific measurement functions are applied to assess code health, and a resulting positive value indicates health *improvement* and a negative value indicates *declinations* in overall health.
+
+<!-- -->
+
+**Function**
+
+Covers all the conditions, validations, and calculations to estimate improvement or declination of the overall health of the project based on the following requirements:
+
+<!-- -->
+
+1.  Receive the *Code Analysis* (Sourcemeter) file which evaluates the complete codebase of the project and contains the *Code* *Metrics (cm)*.
+
+2.  Upload the Code Smells file which is previously setup for the
+    specific project.
+
+3.  Read each line in the *Code Analysis* file and evaluates each *Code Metric (cm)* against each corresponding *Code Smell* with the *Health* *(h)* functions.
+
+4.  Reward each *Code Metric* *(cm)* with 100 units when it complies with the *Code Smell*.
+
+5.  Penalize each *Code Metric* by subtracting units when it does not comply with the *Code Smell.*
+
+6.  Build a quadratic function to penalize *Code Metrics* *(cm)* that
+    are over the large *Code Smell (lcs)* set. Apply penalization up to
+    two times the large *Code Smell (2\*lcs)* and anything over that
+    sets the *health to zero (h = 0 when cm \> 2\*lcs)*
+
+7.  Build a quadratic function to penalize *Code Metrics* *(cm)* that
+    are under the small *Code Smell (scs)*. *Code Metrics (cm)* are
+    always greater or equal to zero
+
+8.  Get average of calculated health of all *Code Metrics* and repeat
+    for the rest of *Code Smells* than apply.
+
+9.  Get average of each calculated health of all *Code Smells* to get
+    total *health* which represents the total health measure of the code base. Compare the health measure against the previous health measure of the project to assess health improvement or health declination.
+
+<!-- -->
+
+**Health measure functions**
+
+Use formulas to calculate and validate conditions of the *Code Metric* *(cm)* value, which are, less than the small *Code Smell  Metric (scm)* for penalization*,* greater than the large *Code Smell Metric (lcs)* for penalization*, or* none of them for reward. This is to calculate the *health* *(h)* of each line of evaluated code included by the code analysis.
+
+<!-- -->
+
+1.  The reward constant (*rw*) stores 100. This value is the total of
+    units rewarded for complying with the corresponding *Code Smell* parameters. It is also used to calculate the health function.
+
+$$\ \ rw = \ 100$$
+
+2.  The *health* (*h*) variable is initialized with zero. It stores the
+    calculated value of health code once the formula is applied.
+
+$$\ \ h = \ \ 0$$
+
+3.  Condition for penalization when code metric is under small *Code Smell* (*cm \< scm*)
+
+$$h = \ rw - \ \ \frac{\left( cm - \ scs \right)^{2}}{\text{scs}^{2}}*rw$$
+
+4.  Condition for penalization when code metric is over large *Code
+    Smell* *(cm \> lcs)*
+
+$$\ \ h = \ \ rw - \ \ \frac{\left( cm - \ lcs \right)^{2}}{\text{lcs}^{2}}*rw$$
+
+5.  Condition for reward when none of the conditions for penalization are met then
+
+> *cm* \>= *scm* and *cm* \<= *lcs*
+
+$$h = \ \ rw$$
+
+**Case**
+
+<!-- -->
+
+a)  Code submission with a set of ten classes and *Code Metric* for
+    *Code Smell* line of code (LOC)*. *
+
+b)  small *Code Smell (scs)* is set to 100 and large *Code Smell (lcs)*
+    is set to 200.
+
+c)  Where *cm* (10, 20, 50) are under small *Code Smell (scs)* it
+    applies penalization formula.
+
+d)  Where *cm* (300, 360, 400, 500) are over large *Code Smell (lcs)* it
+    applies penalization formula.
+
+e)  Where *cm* (100, 150, 200) are between *scs* and *lcs* it applies
+    100 units reward.
+
+f)  Get average of the ten health values to calculate the total health
+    for that *Code Smell*.
+
+![](media/image1.png)
+
+![](media/image2.png)
+
+
+
 **Accessing Susereum's Application Settings**
 ---------------------------------------------
 
