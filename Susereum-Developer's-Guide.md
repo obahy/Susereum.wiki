@@ -234,25 +234,22 @@ You should get the following output:
 
 ## Health Measure Module
 
-**Health Measure Functions to Assess Sustainability of Software**
+## **Health Measure Functions to Assess Sustainability of Software**
 
 **Purpose**
 
  Incentivize and quantify the health and sustainability of code contributions, and ultimately promote sustainable software development practices based on the following requirements:
 
-<!-- -->
 
 1.  Occurrence of a code modification. When the codebase is modified, the network applies health measure functions to estimate the *improvement* or *declination* of the overall health of the codebase because of this modification.
 
 2.  The specific measurement functions are applied to assess code health, and a resulting positive value indicates health *improvement* and a negative value indicates *declinations* in overall health.
 
-<!-- -->
 
 **Function**
 
 Covers all the conditions, validations, and calculations to estimate improvement or declination of the overall health of the project based on the following requirements:
 
-<!-- -->
 
 1.  Receive the *Code Analysis* (Sourcemeter) file which evaluates the complete codebase of the project and contains the *Code* *Metrics (cm)*.
 
@@ -289,25 +286,35 @@ Use formulas to calculate and validate conditions of the *Code Metric* *(cm)* va
 1.  The reward constant (*rw*) stores 100. This value is the total of
     units rewarded for complying with the corresponding *Code Smell* parameters. It is also used to calculate the health function.
 
-$$\\rw=\100$$
+$$
+\ \ rw = \ 100
+$$
 
 2.  The *health* (*h*) variable is initialized with zero. It stores the
     calculated value of health code once the formula is applied.
 
-$$\\h=\\0$$
+$$
+\ \ h = \ \ 0
+$$
 
 3.  Condition for penalization when code metric is under small *Code Smell* (*cm \< scm*)
 
-$$h=\rw-\\\frac{\left(cm-\scs\right)^{2}}{\text{scs}^{2}}*rw$$
+$$
+h = \ rw - \ \ \frac{\left( cm - \ scs \right)^{2}}{\text{scs}^{2}}*rw
+$$
 
 4.  Condition for penalization when code metric is over large *Code
     Smell* *(cm \> lcs)*
 
-$$\\h=\\rw-\\\frac{\left(cm-\lcs\right)^{2}}{\text{lcs}^{2}}*rw$$
+$$
+\ \ h = \ \ rw - \ \ \frac{\left(cm - \ lcs \right)^{2}}{\text{lcs}^{2}}*rw
+$$
 
 5.  Condition for reward when none of the conditions for penalization are met then *cm* \>= *scm* and *cm* \<= *lcs*
 
-$$h=\\rw$$
+$$
+h = \ \ rw
+$$
 
 **Case**
 
