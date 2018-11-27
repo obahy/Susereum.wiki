@@ -286,35 +286,36 @@ Use formulas to calculate and validate conditions of the *Code Metric* *(cm)* va
 1.  The reward constant (*rw*) stores 100. This value is the total of
     units rewarded for complying with the corresponding *Code Smell* parameters. It is also used to calculate the health function.
 
-$$
-\ \ rw = \ 100
-$$
+<p align="center">
+<img src="https://latex.codecogs.com/gif.latex?rw&space;=&space;\&space;100" title="rw = \ 100" /></a>
+</p>
 
 2.  The *health* (*h*) variable is initialized with zero. It stores the
     calculated value of health code once the formula is applied.
 
-$$
-\ \ h = \ \ 0
-$$
+<p align="center">
+<img src="https://latex.codecogs.com/gif.latex?\&space;\&space;h&space;=&space;\&space;\&space;0" title="\ \ h = \ \ 0" />
+</p>
 
 3.  Condition for penalization when code metric is under small *Code Smell* (*cm \< scm*)
 
-$$
-h = \ rw - \ \ \frac{\left( cm - \ scs \right)^{2}}{\text{scs}^{2}}*rw
-$$
+<p align="center">
+<img src="https://latex.codecogs.com/gif.latex?h&space;=&space;\&space;rw&space;-&space;\&space;\&space;\frac{\left(&space;cm&space;-&space;\&space;scs&space;\right)^{2}}{\text{scs}^{2}}*rw" title="h = \ rw - \ \ \frac{\left( cm - \ scs \right)^{2}}{\text{scs}^{2}}*rw" />
+</p>
 
 4.  Condition for penalization when code metric is over large *Code
     Smell* *(cm \> lcs)*
 
-$$
-\ \ h = \ \ rw - \ \ \frac{\left(cm - \ lcs \right)^{2}}{\text{lcs}^{2}}*rw
-$$
+<p align="center">
+<img src="https://latex.codecogs.com/gif.latex?\&space;\&space;h&space;=&space;\&space;\&space;rw&space;-&space;\&space;\&space;\frac{\left(cm&space;-&space;\&space;lcs&space;\right)^{2}}{\text{lcs}^{2}}*rw" title="\ \ h = \ \ rw - \ \ \frac{\left(cm - \ lcs \right)^{2}}{\text{lcs}^{2}}*rw" />
+</p>
 
 5.  Condition for reward when none of the conditions for penalization are met then *cm* \>= *scm* and *cm* \<= *lcs*
 
-$$
-h = \ \ rw
-$$
+<p align="center">
+<img src="https://latex.codecogs.com/gif.latex?h&space;=&space;\&space;\&space;rw" title="h = \ \ rw" />
+</p>
+
 
 **Case**
 
