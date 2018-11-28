@@ -337,9 +337,9 @@ e)  Where *cm* (100, 150, 200) are between *scs* and *lcs* it applies
 f)  Get average of the ten health values to calculate the total health
     for that *Code Smell*.
 
-![Health Case](https://github.com/obahy/Susereum/wiki/images/Healthcase1)
+![Health Case](https://github.com/obahy/Susereum/wiki/images/Healthcase1.png)
 
-![Health Graph](https://github.com/obahy/Susereum/wiki/images/Healthgraph1)
+![Health Graph](https://github.com/obahy/Susereum/wiki/images/Healthgraph1.png)
 
 
 
