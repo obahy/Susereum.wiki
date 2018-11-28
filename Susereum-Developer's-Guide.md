@@ -181,10 +181,10 @@ The data model and transaction language are implemented in a transaction family.
 
 The Family Transaction Module consists of three core families each family handles different business logic:
 1. [Code Smells](https://github.com/obahy/Susereum/wiki/Susereum-Transaction-Family-Specifications)
-2. [Health Measures](https://github.com/obahy/Susereum/wiki/Susereum-Transaction-Family-Specifications)
-3. [Suse](https://github.com/obahy/Susereum/wiki/Susereum-Transaction-Family-Specifications)
+2. Health Measures
+3. Suse
 
-For more details regarding Sawtooth can be found in the official documentation of [Hyperledger Sawtooth](https://sawtooth.hyperledger.org/docs/core/releases/latest/contents.html)
+For more details regarding Sawtooth and its modules will later be discussed in this guide. Additional information can be found in the official documentation of [Hyperledger Sawtooth](https://sawtooth.hyperledger.org/docs/core/releases/latest/contents.html)
 
 
 ## Implementing the GUI
