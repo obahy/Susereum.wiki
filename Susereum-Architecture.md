@@ -18,8 +18,8 @@ First step is to install Susereum on the project. This has to be done by the pro
 
 2. Sawtooth: This module is responsible for provides blockchain platform to keep track of everything, coordinate between modules, generate results and rewards.
 GitHub events sawtooth will be responding to are:
-- New project installation event: in response, sawtooth returns activation link and setup details.
-- Existing project push event: initiate code analysis on the new code and based on the code analysis results, generate Suse.
+   - New project installation event: in response, sawtooth returns activation link and setup details.
+   - Existing project push event: initiate code analysis on the new code and based on the code analysis results, generate Suse.
 
 3. Code Analysis: This module as its name, analyses project code and generates results based on 9 code smells that include Large Class, Small Class, Large Method, Small Method, Large Parameter List, God Class, Inappropriate Intimacy, Comments to code ration (upper and lower bound).
 
