@@ -1,1 +1,1 @@
-<<Overview>> of the Wiki
+Home of the Susereum Wiki
