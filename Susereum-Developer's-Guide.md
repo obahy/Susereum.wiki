@@ -126,19 +126,21 @@ For this step we will have to open multiple terminal.
     - Install Visual Studio (VS) Code, create a 'GitHub Extension' and open the Susereum folder. Use the following instructions in VS Code:
     - ```git branch
        git fetch
-       git status```
+       git status
+      ```
     - to remove the data keys and logs, please navigate to the sawtooth directory and enter the following commands:
        ```rm -rf data
        rm -rf keys
-       rm -rf logs```
+       rm -rf logs 
+       ```
 * start all processor families, each processor family needs to run on its own terminal
-    - got to the next terminal and run:
+    - go to the next terminal and run:
         - `cd bin/`
         - `python3 code_smell-tp -v`
-    - got to the next terminal and run:
+    - go to the next terminal and run:
         - `cd bin/`
         - `python3 health-tp -v`
-    - got to the next terminal and run:
+    - go to the next terminal and run:
         - `cd bin/`
         - `python3 suse-tp -v`
 
