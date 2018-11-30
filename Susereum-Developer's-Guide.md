@@ -38,6 +38,9 @@ evaluation reports, proposal history, and project contributors.
 -   Python 3.5 or higher
 
 
+-   Git
+
+
 -   Sawtooth
 
 
