@@ -21,10 +21,10 @@ GitHub events sawtooth will be responding to are:
    - New project installation event: in response, sawtooth returns activation link and setup details.
    - Existing project push event: initiate code analysis on the new code and based on the code analysis results, generate Suse.
 
-3. Code Analysis: This module as its name, analyses project code and generates results based on 9 code smells that include Large Class, Small Class, Large Method, Small Method, Large Parameter List, God Class, Inappropriate Intimacy, Comments to code ration (upper and lower bound).
+3. Code Analysis: This module as its name, analysis project code and generates results based on 9 code smells that include Large Class, Small Class, Large Method, Small Method, Large Parameter List, God Class, Inappropriate Intimacy, Comments to code ration (upper and lower bound).
 
 
-Susereum's Architecture consists of three other helper modules:
+Susereum's Architecture consists of three other modules:
 
 * Event Handler: Responsible for redirecting events to the correct module within Susereum.
 
