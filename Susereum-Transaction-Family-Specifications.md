@@ -1,4 +1,4 @@
-# code-smell Family Specification.
+# Family Transaction Specifications
 The code-smell family provides a methodology for managing code smell functions.
 
 The code-smell family handles the business logic to process Susereum's protocol which controls all operations related to code smells (load default configuration, propose new metrics, and vote for proposals).
