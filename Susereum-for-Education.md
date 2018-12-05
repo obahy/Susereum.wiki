@@ -6,11 +6,11 @@ In open source projects, it is common that contributors commit code fragments to
 
 By implementing Susereum as a suitable product for code sustainability, contributors can soon find a reason to make their live more convenient in improving their code.
 
-### How Susereum could Improve Code
+### How Susereum can Improve Code
 
 The potential impact of improving code or software lies on the cost and reliability of many software-intensive systems which is significant. Providing Susereum succeeds, the impact could be very scalable. This extends to but is not limited to code sustainability, research, science and professional environments among others.
 
-### The Impact of Susereum on Open source, Students and Professionals
+### The Impact of Susereum on Open Source, Students and Professionals
 
 Many open source software show little structure and with diverse contributors which often experience high contributors’ turnover rates. Clearly then , achieving a high-quality codebase is a challenge and imposing strict coding standards is often unpractical for many reasons. 
 
