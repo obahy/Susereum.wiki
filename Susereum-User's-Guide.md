@@ -1,18 +1,16 @@
 ## Background
 
 Susereum is a software system that aids software projects towards more
-sustainable code. This is accomplished by enforcing a set of code standards that are 
-designed to prevent or mitigate the implementation future code smells.
+sustainable code. This is accomplished by restructuring incentives to reward code authors with a crypto credit (called Suse). Susereum measures quality of code using metrics defined by the project peers themselves. Alternatively, the peers can reuse default quality measures.
 
+Using Susereum for your codebase is a seamless process as it does not require any change to your infrastructure or tooling. Susereum listens to change in your code repository and monitors code quality change over time.
 
-Following this further, Susereum keeps track of all agreements and records throughout the 
-project’s lifecycle using blockchain. Susereum also evaluates that a project’s metadata is meeting these set standards.
-
-The following guide provides the requirements and steps for users who are interested in incorporating Susereum to their GitHub project.
+The following guide provides the requirements and steps for users who wish to use Susereum for their GitHub project.
 
 
 ## Requirements
 
+Any operating system or a VM from the following:
 * Windows 10
 * Ubuntu 16.04
 * Python 3 or higher
@@ -21,7 +19,9 @@ The following guide provides the requirements and steps for users who are intere
 
 ## Installation
 
-Since Susereum is still currently under development, the Github app is not currently available in your repo. For the time being, you can install Susereum using the following steps:
+You can install Susereum using the following steps:
+***
+
 
 * Use the Command Prompt/Terminal/your favorite Python Editor to clone or download the Susereum Repository by using the following link: 
 
@@ -61,3 +61,4 @@ Any stakeholder in your team can propose new or edit existing metrics by followi
 Currently Susereum offers the discovery of nine code smells. If you wish to see another code smell in future iterations, you can send your request to:
 
 > <Susereum@gmail.com> 
+***
