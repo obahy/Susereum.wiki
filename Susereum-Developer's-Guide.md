@@ -247,7 +247,7 @@ On the GitHub script terminal:
 
 ### Step 4: Editing the script
 1. SSH into the Susereum server
-`ssh practicum2018@129.108.7.2`
+`<server_user_id>\@<use.your.IP.address>`
 2. Navigate to the script
 `cd ~/Desktop/Github`
 3. Edit the script. There are multiple methods of editing the script, including `nano`, `vim`, `emacs`, etc. We will assume the developer is familiar with vim.
