@@ -1,3 +1,7 @@
 ## Susereum
 
-Welcome to the Susereum Wiki! Whether you are a client or a developer, the Wiki provides a detailed description of the Susereum’s philosophy and vision, architecture, blockchain implementation and user guides among others. The inspiration behind how this product is constructed is exposed throughout Dr. Omar Badreddin's academic articles which provides the motivation behind developing this project. Lastly, this wiki provides the intention to establish a firm foundation for those who wish to learn, develop or improve upon the development of Susereum.
+Welcome to the Susereum Wiki! 
+
+Susereum is a Blockchain platform to reward open source developers for their contributions.
+
+This Wiki provides a detailed description of the Susereum’s philosophy and vision, architecture, blockchain implementation and user guides among others. The inspiration behind how this product is constructed is exposed throughout [Dr. Omar Badreddin's](www.Badreddin.com) academic articles which provides the motivation behind developing this project.
