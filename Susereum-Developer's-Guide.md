@@ -276,7 +276,7 @@ Sawtooth consists of several Ubuntu packages that can be installed together usin
 **Note**: we should have git install in your machine.
 ```bash
     cd $HOME
-    got clone https://github.com/obahy/Susereum.git
+    git clone https://github.com/obahy/Susereum.git
 ```
 
 After getting the repository, go to the folder and complete the working directory.
