@@ -454,3 +454,4 @@ Susereum product:
 Videos on how to:
 
 > [Edit Suseruem Scripts on your Local Machine/Device](https://drive.google.com/open?id=1SA41HhLmiXrnO5CyacVwMkrxVZkzMJvx)
+> [How to Navigate the Susereum GUI](https://drive.google.com/open?id=192oHicYJkpKkeuCtSpLVLdfvHgpTXt6C)
