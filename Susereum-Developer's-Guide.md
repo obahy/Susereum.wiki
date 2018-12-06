@@ -451,6 +451,6 @@ Susereum can NOT listen to those events.*
 Here are some helpful links that will help you navigate through the 
 Susereum product:
 
-Video on how to edit Suseruem scripts on your local machine/device:
+Videos on how to:
 
-> <https://drive.google.com/open?id=1SA41HhLmiXrnO5CyacVwMkrxVZkzMJvx>
+> [Edit Suseruem Scripts on your Local Machine/Device](https://drive.google.com/open?id=1SA41HhLmiXrnO5CyacVwMkrxVZkzMJvx)
