@@ -59,11 +59,13 @@ Your project dashboard provides two functionalities to all your project team mem
 **3) Redefine Sustainability Metrics**
 Any stakeholder in your team can propose new or edit existing metrics by following [Susereum Protocol](https://github.com/obahy/Susereum/wiki/Susereum's-Protocol).
 
-### Video Walkthrough on How to Navigate the Windows of the Susereum GUI
+### Video Walkthrough for Susereum GUI
 
 User's use the following link on how to use the Susereum product on their GitHub projects:
 
-> [How to Use Susereum](https://drive.google.com/open?id=192oHicYJkpKkeuCtSpLVLdfvHgpTXt6C)   
+> [How to Use Susereum](https://drive.google.com/open?id=192oHicYJkpKkeuCtSpLVLdfvHgpTXt6C)
+
+> [How to Commit a Vote](https://drive.google.com/open?id=1msb0KD3RMWYK1l7aB9cdJ1fNbvWL2QrS)   
 
 ## Adding Features
 
