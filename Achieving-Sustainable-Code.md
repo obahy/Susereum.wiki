@@ -116,3 +116,66 @@ The Family Transaction Module consists of three core families each family handle
 3. Suse
 
 For more details regarding Sawtooth and its modules will later be discussed in this guide. Additional information can be found in the official documentation of [Hyperledger Sawtooth](https://sawtooth.hyperledger.org/docs/core/releases/latest/contents.html)
+
+**Health Measure Functions**
+
+Use formulas to calculate and validate conditions of the *Code Metric* *(cm)* value, which are, less than the small *Code Smell  Metric (scm)* for penalization*,* greater than the large *Code Smell Metric (lcs)* for penalization*, or* none of them for reward. This is to calculate the *health* *(h)* of each line of evaluated code included by the code analysis.
+
+
+1.  The reward constant (*rw*) stores 100. This value is the total of
+    units rewarded for complying with the corresponding *Code Smell* parameters. It is also used to calculate the health function.
+
+<p align="center">
+<img src="https://latex.codecogs.com/gif.latex?rw&space;=&space;\&space;100" title="rw = \ 100" /></a>
+</p>
+
+2.  The *health* (*h*) variable is initialized with zero. It stores the
+    calculated value of health code once the formula is applied.
+
+<p align="center">
+<img src="https://latex.codecogs.com/gif.latex?\&space;\&space;h&space;=&space;\&space;\&space;0" title="\ \ h = \ \ 0" />
+</p>
+
+3.  Condition for penalization when code metric is under small *Code Smell* (*cm \< scm*)
+
+<p align="center">
+<img src="https://latex.codecogs.com/gif.latex?h&space;=&space;\&space;rw&space;-&space;\&space;\&space;\frac{\left(&space;cm&space;-&space;\&space;scs&space;\right)^{2}}{\text{scs}^{2}}*rw" title="h = \ rw - \ \ \frac{\left( cm - \ scs \right)^{2}}{\text{scs}^{2}}*rw" />
+</p>
+
+4.  Condition for penalization when code metric is over large *Code
+    Smell* *(cm \> lcs)*
+
+<p align="center">
+<img src="https://latex.codecogs.com/gif.latex?\&space;\&space;h&space;=&space;\&space;\&space;rw&space;-&space;\&space;\&space;\frac{\left(cm&space;-&space;\&space;lcs&space;\right)^{2}}{\text{lcs}^{2}}*rw" title="\ \ h = \ \ rw - \ \ \frac{\left(cm - \ lcs \right)^{2}}{\text{lcs}^{2}}*rw" />
+</p>
+
+5.  Condition for reward when none of the conditions for penalization are met then *cm* \>= *scm* and *cm* \<= *lcs*
+
+<p align="center">
+<img src="https://latex.codecogs.com/gif.latex?h&space;=&space;\&space;\&space;rw" title="h = \ \ rw" />
+</p>
+
+
+**Case**
+
+a)  Code submission with a set of ten classes and *Code Metric* for
+    *Code Smell* line of code (LOC).
+
+b)  small *Code Smell (scs)* is set to 100 and large *Code Smell (lcs)*
+    is set to 200.
+
+c)  Where *cm* (10, 20, 50) are under small *Code Smell (scs)* it
+    applies penalization formula.
+
+d)  Where *cm* (300, 360, 400, 500) are over large *Code Smell (lcs)* it
+    applies penalization formula.
+
+e)  Where *cm* (100, 150, 200) are between *scs* and *lcs* it applies
+    100 units reward.
+
+f)  Get average of the ten health values to calculate the total health
+    for that *Code Smell*.
+
+![Health Case](https://github.com/obahy/Susereum/wiki/images/Healthcase1.png)
+
+![Health Graph](https://github.com/obahy/Susereum/wiki/images/Healthgraph1.png)
