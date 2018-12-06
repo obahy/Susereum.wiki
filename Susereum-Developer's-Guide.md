@@ -381,55 +381,6 @@ You should get the following output:
 *Note: If you are not on the UTEP campus, please connect using a UTEP's VPN*
 
 
-## Health Measure Module
-
-## **Health Measure Functions to Assess Sustainability of Software**
-
-**Purpose**
-
- Incentivize and quantify the health and sustainability of code contributions, and ultimately promote sustainable software development practices based on the following requirements:
-
-
-1.  Occurrence of a code modification. When the codebase is modified, the network applies health measure functions to estimate the *improvement* or *declination* of the overall health of the codebase because of this modification.
-
-2.  The specific measurement functions are applied to assess code health, and a resulting positive value indicates health *improvement* and a negative value indicates *declinations* in overall health.
-
-
-**Function**
-
-Covers all the conditions, validations, and calculations to estimate improvement or declination of the overall health of the project based on the following requirements:
-
-
-1.  Receive the *Code Analysis* (Sourcemeter) file which evaluates the complete codebase of the project and contains the *Code* *Metrics (cm)*.
-
-2.  Upload the Code Smells file which is previously setup for the
-    specific project.
-
-3.  Read each line in the *Code Analysis* file and evaluates each *Code Metric (cm)* against each corresponding *Code Smell* with the *Health* *(h)* functions.
-
-4.  Reward each *Code Metric* *(cm)* with 100 units when it complies with the *Code Smell*.
-
-5.  Penalize each *Code Metric* by subtracting units when it does not comply with the *Code Smell.*
-
-6.  Build a quadratic function to penalize *Code Metrics* *(cm)* that
-    are over the large *Code Smell (lcs)* set. Apply penalization up to
-    two times the large *Code Smell (2\*lcs)* and anything over that
-    sets the *health to zero (h = 0 when cm \> 2\*lcs)*
-
-7.  Build a quadratic function to penalize *Code Metrics* *(cm)* that
-    are under the small *Code Smell (scs)*. *Code Metrics (cm)* are
-    always greater or equal to zero
-
-8.  Get average of calculated health of all *Code Metrics* and repeat
-    for the rest of *Code Smells* than apply.
-
-9.  Get average of each calculated health of all *Code Smells* to get
-    total *health* which represents the total health measure of the code base. Compare the health measure against the previous health measure of the project to assess health improvement or health declination.
-
-
-
-
-
 
 **Accessing Susereum's Application Settings**
 ---------------------------------------------
