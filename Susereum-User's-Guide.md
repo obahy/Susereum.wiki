@@ -44,6 +44,10 @@ Congratulations! You can now start your journey on developing more sustainable c
 
 ## How to use Susereum!
 
+### Overview
+
+Here is a general overview of how Susereum will be used
+
 **1) Request Project Listing**
 The first step is to request your project codebase to be enlisted in Susereum. Enlisting your codebase allows Susereum to monitor your codebase sustainability, measure sustainability changes over time, and issue credit (Suse) for contributors.
 
@@ -55,6 +59,11 @@ Your project dashboard provides two functionalities to all your project team mem
 **3) Redefine Sustainability Metrics**
 Any stakeholder in your team can propose new or edit existing metrics by following [Susereum Protocol](https://github.com/obahy/Susereum/wiki/Susereum's-Protocol).
 
+### Video Walkthrough on How to Navigate the Windows of the Susereum GUI
+
+User's use the following link on how to use the Susereum product on their GitHub projects:
+
+> [How to Use Susereum](https://drive.google.com/open?id=192oHicYJkpKkeuCtSpLVLdfvHgpTXt6C)   
 
 ## Adding Features
 
