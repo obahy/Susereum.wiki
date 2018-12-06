@@ -333,9 +333,6 @@ More information regarding sawtooth installation and components can be found in 
 
 
 
-
-
-
 ## Implementing the GUI
 
 ## Susereum GUI
@@ -391,14 +388,11 @@ You should get the following output:
 
 As of now, Susereum is not a public application, it is only available to 
 the owner and current contributors.  For this reason, a new GitHub 
-account was created specifically for Susereum. The credentials to access 
-this account are the following:
+account was created specifically for Susereum. To access the developer's contents and the credentials to access 
+the account, use the following link:
 
+[Github Credentials](https://drive.google.com/open?id=1qUA6dxNmVp2Z0kqnkpPqWf4-FHSGaTEqj5K9p_Pm4YE)
 
-```
-Email: susereum@gmail.com
-Password: rFmqNBlr8Gw6
-```
 
 ### **GitHub App Settings**
 
