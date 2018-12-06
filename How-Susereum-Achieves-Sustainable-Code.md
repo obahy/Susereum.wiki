@@ -1,5 +1,3 @@
-## How Susereum Achieves Sustainable Code
-
 ## Code Analysis
 
 ### Background
