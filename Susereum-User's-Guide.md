@@ -37,9 +37,9 @@ sudo ./install.sh
 * Now have access to all Susereum’s project files. These include
 GTK+, GUI application using the PyGObject:
 
-``` 
-https://pygobject.readthedocs.io/en/latest/getting_started.html
-```
+
+[Getting Started with GTK](https://pygobject.readthedocs.io/en/latest/getting_started.html)
+
 
 * Locate the login script which can be found under, “Susereum-master/GUI/login_screen.py”. Run the script and enter your GitHub credentials. 
 
