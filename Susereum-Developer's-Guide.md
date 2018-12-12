@@ -48,6 +48,9 @@ evaluation reports, proposal history, and project contributors.
         Sawtooth on Ubuntu 16:
         [How to install Sawtooth](https://sawtooth.hyperledger.org/docs/core/releases/latest/app_developers_guide/ubuntu.html)
 
+    -   Alternatively, you can set up sawtooth using the following video link: 
+       [Setting up Sawtooth on Ubuntu 16.04](https://www.youtube.com/watch?v=moWkiI0z6U8)
+
 
     -   For more details regarding the internal functions of the blockchain,
         you can consult the official documentation of 
@@ -82,6 +85,8 @@ The following steps will guide throughout the process of getting the necessary c
 To get up and running with the GitHub ModuleScript, one can view the following video (provided its dependencies are installed form the requirements section): 
 
 > [Running Suseruem Scripts on your Local Machine/Device](https://drive.google.com/open?id=1SA41HhLmiXrnO5CyacVwMkrxVZkzMJvx)
+
+Alternatively, developers can use the upcoming section on how to set up and run the GitHub ModuleScript.
 
 **Running Susereum**
 --------------------
