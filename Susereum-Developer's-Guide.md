@@ -272,7 +272,7 @@ If you have already installed sawtooth using the links provided in the **Require
 
 > [How to install Sawtooth on Ubuntu 16](https://sawtooth.hyperledger.org/docs/core/releases/latest/app_developers_guide/ubuntu.html)
  
-> [Video on Setting up Sawtooth on Ubuntu 16.04](https://www.youtube.com/watch?v=moWkiI0z6U8)
+> [Video: Setting up Sawtooth on Ubuntu 16.04](https://www.youtube.com/watch?v=moWkiI0z6U8)
 
 
 Susereum's Developers can use the command line interface of each processor family to test and validate their changes. Details of all command line interfaces can be found at: [CLI Command Reference](https://github.com/obahy/Susereum/wiki/Susereum-CLI_Reference)
