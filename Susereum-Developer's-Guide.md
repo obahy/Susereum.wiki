@@ -82,9 +82,9 @@ The following steps will guide throughout the process of getting the necessary c
 
 ## Contributing to the Susereum GitHub ModuleScript
 
-To get up and running with the GitHub ModuleScript, one can view the following video (provided its dependencies are installed form the requirements section): 
+To get up and running with the GitHub ModuleScript, one can view the following video (provided its dependencies are installed form the **Requirements Section**): 
 
-> [Running Suseruem Scripts on your Local Machine/Device](https://drive.google.com/open?id=1SA41HhLmiXrnO5CyacVwMkrxVZkzMJvx)
+> [Video: Running Suseruem Scripts on your Local Machine/Device](https://drive.google.com/open?id=1SA41HhLmiXrnO5CyacVwMkrxVZkzMJvx)
 
 Alternatively, developers can use the upcoming section on how to set up and run the GitHub ModuleScript.
 
@@ -268,7 +268,7 @@ Please see [https://developer.github.com/v3/activity/events/types/](https://deve
 
 ## Sawtooth Module
 
-If you have already installed sawtooth using the links provided in the Requirements Section, Please ignore this module. If you have not yet installed sawtooth, please use the following links:
+If you have already installed sawtooth using the links provided in the **Requirements Section**, Please ignore this module. If you have not yet installed sawtooth, please use the following links:
 
 > [How to install Sawtooth on Ubuntu 16](https://sawtooth.hyperledger.org/docs/core/releases/latest/app_developers_guide/ubuntu.html)
  
