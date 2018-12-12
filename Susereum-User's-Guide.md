@@ -28,7 +28,13 @@ You can install Susereum using the following steps:
 ```
 https://github.com/obahy/Susereum.git
 ```
-* Once you clone the repository, you now have access to all Susereum’s project files. These include
+* Once you clone the repository, you will need to run the install script
+```
+cd Susereum/ServerSideScripts/
+sudo ./install.sh
+```
+* Unzip SourceMeter into Susereum/CodeAnalysis/SourceMeter_Interface/
+* Now have access to all Susereum’s project files. These include
 GTK+, GUI application using the PyGObject:
 
 ``` 
