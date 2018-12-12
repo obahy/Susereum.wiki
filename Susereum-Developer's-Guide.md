@@ -283,6 +283,8 @@ More information regarding sawtooth installation and components can be found in 
 
 ## Implementing the GUI
 
+For more information on how to use the GUI, please see **Helpful Links** at the bottom of this page.
+
 ## Susereum GUI
 Susereum GUI is developed using GIMP Toolkit (a.k.a GTK). GTK is a multi-platform toolkit for creating graphical user interfaces. GTK supports [wide range of languages](https://www.gtk.org/language-bindings.php) including Python and Java. 
 
