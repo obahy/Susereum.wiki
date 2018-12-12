@@ -268,73 +268,12 @@ Please see [https://developer.github.com/v3/activity/events/types/](https://deve
 
 ## Sawtooth Module
 
-### Step One: Install Sawtooth for Ubuntu
-Add the stable repository to your system. Run the following commands
-```bash
-    sudo apt-key adv --keyserver hkp://keyserver.ubuntu.com:80 --recv-keys 8AA7AF1F1091A5FD
-    sudo add-apt-repository 'deb http://repo.sawtooth.me/ubuntu/1.0/stable xenial universe'
-    sudo apt-get update
-```
+If you have already installed sawtooth using the links provided in the Requirements Section, Please ignore this module. If you have not yet installed sawtooth, please use the following links:
 
-Sawtooth consists of several Ubuntu packages that can be installed together using the sawtooth metapackage. Run the following command.<br>
-```bash
-    sudo apt-get install -y sawtooth
-```
+> [How to install Sawtooth on Ubuntu 16](https://sawtooth.hyperledger.org/docs/core/releases/latest/app_developers_guide/ubuntu.html)
+ 
+> [Video on Setting up Sawtooth on Ubuntu 16.04](https://www.youtube.com/watch?v=moWkiI0z6U8)
 
-### Step Two: Clone Susereum repo
-**Note**: we should have git install in your machine.
-```bash
-    cd $HOME
-    git clone https://github.com/obahy/Susereum.git
-```
-
-After getting the repository, go to the folder and complete the working directory.
-```bash
-    cd $HOME/Susereum
-    mkdir data logs key policy
-```
-### Step Three: Create SAWTOOTH_HOME variable
-Run the following command to specific our work directory.
-```bash
-    cd $HOME/Susereum
-    export SAWTOOTH_HOME=`pwd`
-```
-
-### Step Four: Create public key
-Each node in the Susereum network needs a pair of keys. We will create a pair for our user and a pair for the validator.
-```bash
-    sawtooth keygen (create usuer pair keys)
-    sawadm keygen   (cresate validator pair keys)
-```
-
-### Step Five: Start Susereum
-For this step we will have to open multiple terminal.
-* Run sawtooth-rest-api
-* Run sawtooth validator
-* Load Settings Family (Open new terminal):
-    - run: `settings-tp -v`
-* Load blocklist (Open new terminal):
-    - add: `sawtooth blocklist` and sawtooth-susereum should start running
-    - Install Visual Studio (VS) Code, create a 'GitHub Extension' and open the Susereum folder. Use the following instructions in VS Code:
-    - ```git branch
-       git fetch
-       git status
-      ```
-    - to remove the data keys and logs, please navigate to the sawtooth directory and enter the following commands:
-       ```rm -rf data
-       rm -rf keys
-       rm -rf logs 
-       ```
-* start all processor families, each processor family needs to run on its own terminal
-    - go to the next terminal and run:
-        - `cd bin/`
-        - `python3 code_smell-tp -v`
-    - go to the next terminal and run:
-        - `cd bin/`
-        - `python3 health-tp -v`
-    - go to the next terminal and run:
-        - `cd bin/`
-        - `python3 suse-tp -v`
 
 Susereum's Developers can use the command line interface of each processor family to test and validate their changes. Details of all command line interfaces can be found at: [CLI Command Reference](https://github.com/obahy/Susereum/wiki/Susereum-CLI_Reference)
 
