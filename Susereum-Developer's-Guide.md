@@ -300,7 +300,7 @@ Since we have used Ubuntu as the primary OS for Susereum development, the steps 
     sudo apt-get -y install python
 ```
 
-### #Install pip for Python
+#### Install pip for Python
 
 ``` 
     bash
