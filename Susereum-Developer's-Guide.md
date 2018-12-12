@@ -77,7 +77,11 @@ Information regarding Susereum Architecture [Susereum Architecture](https://gith
 
 The following steps will guide throughout the process of getting the necessary components to contribute to the Development of Susereum. The first component that we will address is the GitHub Module and its components. Next, we will discuss the Sawtooth Blockchain module.
 
-## Contributing to the Susereum GithHub ModuleScript
+## Contributing to the Susereum GitHub ModuleScript
+
+To get up and running with the GitHub ModuleScript, one can view the following video (provided its dependencies are installed form the requirements section): 
+
+> [Running Suseruem Scripts on your Local Machine/Device](https://drive.google.com/open?id=1SA41HhLmiXrnO5CyacVwMkrxVZkzMJvx)
 
 **Running Susereum**
 --------------------
@@ -446,8 +450,6 @@ Here are some helpful links that will help you navigate through the
 Susereum product:
 
 Videos on how to:
-
-> [Edit Suseruem Scripts on your Local Machine/Device](https://drive.google.com/open?id=1SA41HhLmiXrnO5CyacVwMkrxVZkzMJvx)
 
 > [Navigate the Susereum GUI](https://drive.google.com/open?id=192oHicYJkpKkeuCtSpLVLdfvHgpTXt6C)
 
