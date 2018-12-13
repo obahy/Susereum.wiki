@@ -50,7 +50,61 @@ GTK+, GUI application using the PyGObject:
      **Code Analysis** section*
 
 
-* Locate the login script which can be found under, “Susereum-master/GUI/login_screen.py”. Run the script and enter your GitHub credentials. 
+* Locate the login script which can be found under, “Susereum-master/GUI/login_screen.py”. Run the script and enter your GitHub credentials.
+
+### Locating the Config File
+
+* In order to upload your GitHub repository to Susereum, go to the GitHub repository where Susereum has been installed and view the **Config (.suse)** file which should look like the following:
+
+```
+
+# Copyright 2017 Intel Corporation
+#
+# Licensed under the Apache License, Version 2.0 (the "License");
+# you may not use this file except in compliance with the License.
+# You may obtain a copy of the License at
+#
+#     http://www.apache.org/licenses/LICENSE-2.0
+#
+# Unless required by applicable law or agreed to in writing, software
+# distributed under the License is distributed on an "AS IS" BASIS,
+# WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
+# See the License for the specific language governing permissions and
+# limitations under the License.
+# ------------------------------------------------------------------------------
+
+#
+# Sawtooth -- Settings Transaction Processor Configuration
+#
+[about]
+NewuserLink = "http://Some.IP.Address./connect/tmp.<fileID>"
+Title = "Code Smell Family Configuration"
+
+[vote_setting]
+proposal_active_days = 3
+approval_treshold = 1
+
+[code_smells.method]
+SmallMethod = [ 5, 1,]
+LargeParameterList = [ 5, 1,]
+LargeMethod = [ 50, 1,]
+
+[code_smells.comments]
+CommentsToCodeRatioUpper = [ 35.0, 1.0,]
+CommentsToCodeRatioLower = [ 10.0, 1.0,]
+
+[code_smells.class]
+SmallClass = [ 10, 1,]
+GodClass = [ 5, 1,]
+LargeClass = [ 100, 1,]
+InappropriateIntimacy = [ 5, 1,]
+
+
+```
+
+* Use copy the 'NewUserLink' to Susereum so your project can be analyzed. For More information regarding the GUI, please refer to the **GUI Module** and **Helpful Links Module** found later in this guide.
+
+*Note: The config file "**.suse**" in you project is written in "**TOML**"*  
 
 * In future iterations, we will make this process a downloadable file 
 
