@@ -18,8 +18,6 @@ Any operating system or a VM from the following:
 
 
 * Python 3 or higher
-
-
   - If you do not have Python installed, you can download it [here](https://www.python.org/downloads/)
 
 
