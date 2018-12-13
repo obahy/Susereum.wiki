@@ -41,6 +41,15 @@ evaluation reports, proposal history, and project contributors.
 -   Git
 
 
+-   SourceMeter
+
+
+   -   For information on how to install SourceMeter, please refer to the **Developing Susereum for Personal Use** 
+       Section.
+
+   -   For more information on SourceMeter product, please refer to [How Susereum Achieves Sustainable Code]() 
+       page
+
 -   Sawtooth
 
 
