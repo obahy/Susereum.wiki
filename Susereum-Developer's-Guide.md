@@ -156,7 +156,7 @@ InappropriateIntimacy = [ 5, 1,]
 
 * Use copy the 'NewUserLink' to Susereum so your project can be analyzed. For More information regarding the GUI, please refer to the **GUI Module** and **Helpful Links Module** found later in this guide.
 
-* Note: The config file "**.suse**" in you project is written in **TOML** * 
+*Note: The config file "**.suse**" in you project is written in "**TOML**"* 
 
 ### Susereum Developer's Setup Guide
 If you are planning to get familiar with the codebase and developing on the Susereum product, please read the upcoming sections. 
