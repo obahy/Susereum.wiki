@@ -80,14 +80,34 @@ Ubuntu to install the required libraries*
 
 
 ## Developing Susereum for Personal Use
-For developers who wish to modify or view the code base for Susereum can do so on their system/machine by cloning the following GitHub link:
+For developers who wish to modify or view the code base for Susereum can do so on their system/machine by cloning the following GitHub link and do the following steps:
 
-> <https://github.com/obahy/Susereum.git> 
+* Use the Command Prompt/Terminal/your favorite Python Editor to clone or download the Susereum Repository by using the following link: 
+
+```
+https://github.com/obahy/Susereum.git
+```
+* Once you clone the repository, you will need to run the install script
+```
+cd Susereum/ServerSideScripts/
+sudo ./install.sh
+```
+* Unzip SourceMeter into Susereum/CodeAnalysis/SourceMeter_Interface/
+* Now have access to all Susereum’s project files. These include
+GTK+, GUI application using the PyGObject:
+
+
+[Getting Started with GTK](https://pygobject.readthedocs.io/en/latest/getting_started.html)
+
+
+* Locate the login script which can be found under, “Susereum-master/GUI/login_screen.py”. Run the script and enter your GitHub credentials. 
 
 ### Susereum Developer's Setup Guide
 If you are planning to get familiar with the codebase and developing on the Susereum product, please read the upcoming sections. 
 
-Information regarding Susereum Architecture [Susereum Architecture](https://github.com/obahy/Susereum/wiki/Susereum-Architecture)
+Information regarding Susereum Architecture: [Susereum Architecture](https://github.com/obahy/Susereum/wiki/Susereum-Architecture)
+
+Information regarding how Susereum achieves sustainable code: [How Susereum Achieves Sustainable Code](https://github.com/obahy/Susereum/wiki/How-Susereum-Achieves-Sustainable-Code)
 
 The following steps will guide throughout the process of getting the necessary components to contribute to the Development of Susereum. The first component that we will address is the GitHub Module and its components. Next, we will discuss the Sawtooth Blockchain module.
 
