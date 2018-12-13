@@ -12,10 +12,18 @@ The following guide provides the requirements and steps for users who wish to us
 
 Any operating system or a VM from the following:
 * Windows 10
+
+
 * Ubuntu 16.04
+
+
 * Python 3 or higher
+
+
   - If you do not have Python installed, you can download it [here](https://www.python.org/downloads/)
-* Github account
+
+
+* GitHub account
 
 ## Installation
 
