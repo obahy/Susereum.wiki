@@ -39,6 +39,8 @@ https://github.com/obahy/Susereum.git
 cd Susereum/ServerSideScripts/
 sudo ./install.sh
 ```
+* Download SourcerMeter using this [link](https://www.sourcemeter.com/download/)
+  - You will need to enter a valid email where this is where your downloadable **.zip** or **.tar** file will be sent.
 * Unzip SourceMeter into Susereum/CodeAnalysis/SourceMeter_Interface/
 * Now have access to all Susereum’s project files. These include
 GTK+, GUI application using the PyGObject:
