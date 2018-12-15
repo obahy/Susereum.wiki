@@ -494,3 +494,5 @@ Videos on how to:
 > [Navigate the Susereum GUI](https://drive.google.com/open?id=192oHicYJkpKkeuCtSpLVLdfvHgpTXt6C)
 
 > [Commit a Vote](https://drive.google.com/open?id=1msb0KD3RMWYK1l7aB9cdJ1fNbvWL2QrS)
+
+> [Accessing Sawtooth Explorer](https://drive.google.com/open?id=1iz1SJuItxRTVqULB5QBVvS40QGZGNXVJ)
