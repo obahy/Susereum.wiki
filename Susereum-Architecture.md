@@ -34,4 +34,4 @@ Susereum's Architecture consists of three other modules:
 
  
 
-All of these modules/interfaces work together which form Susereum, where Suesereum follows a set of code standards using blockchain that aids in the completion of sustainable code. More information on Susereums' Architecture can be found in the [Software Architecture Document v6.3](https://drive.google.com/open?id=1Ox2Z14TjUyGZtCs0g4cIYK_TTNwv9zuQ) 
+All of these modules/interfaces work together which form Susereum, where Suesereum follows a set of code standards using blockchain that aids in the completion of sustainable code. More information on Susereums' Architecture can be found in the [Software Architecture Document v7.0](https://drive.google.com/open?id=112fHtTbSeJkt4vFaXJkLc8vn-V20JK28) 
