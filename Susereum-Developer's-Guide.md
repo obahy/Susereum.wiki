@@ -44,10 +44,10 @@ evaluation reports, proposal history, and project contributors.
 -   SourceMeter
 
 
-   -   For information on how to install SourceMeter, please refer to the **Developing Susereum for Personal Use** 
+    -   For information on how to install SourceMeter, please refer to the **Developing Susereum for Personal Use** 
        section.
 
-   -   For more information on SourceMeter product, please refer to [How Susereum Achieves Sustainable Code](https://github.com/obahy/Susereum/wiki/How-Susereum-Achieves-Sustainable-Code) 
+    -   For more information on SourceMeter product, please refer to [How Susereum Achieves Sustainable Code](https://github.com/obahy/Susereum/wiki/How-Susereum-Achieves-Sustainable-Code) 
        page which can be located in the **Code Analysis** section.
 
 
